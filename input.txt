@@ -1,0 +1,3 @@
+Hello, Eleni!
+This is a sample text file.
+We will convert this text to uppercase.
